@@ -2,7 +2,6 @@ import express from "express";
 import cors from 'cors';
 import dotenv from "dotenv";
 import { buildVehicleAnalytics } from './services/analyticsBuilder.js';
-import { status } from "init";
 
 dotenv.config();
 
