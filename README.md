@@ -11,6 +11,7 @@ A full-stack telematics analytics platform built to ingest, cleanse, and analyze
 * **Hosted Frontend Application:** https://fuelconsumptionanalysis.vercel.app/
 * **Hosted Backend API:** https://fuelconsumptionanalysis-api.vercel.app/api/analytics
 * **Technology Stack:** Node.js, Express, React (Vite), Tailwind CSS, Recharts, Lucide Icons, Vercel
+* **Algorithm Explanation:** https://docs.google.com/document/d/1qF-TPaxijHgjhXjd9qQDDPsrlSIMDnvjG0lTL6auHZ4/edit?usp=sharing
 
 ---
 
