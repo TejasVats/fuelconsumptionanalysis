@@ -30,3 +30,12 @@ app.get('/api/analytics', async (req, res) => {
 });
 
 app.listen(PORT, () => console.log(`Backend running on port: ${PORT}`));
+
+
+if (process.env.NODE_ENV !== 'production') {
+    app.listen(PORT, () => {
+        console.log(`MoveAI Analytics Backend running on http://localhost:${PORT}`);
+    });
+}
+
+export default app;
