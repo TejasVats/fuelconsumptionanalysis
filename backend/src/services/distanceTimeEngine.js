@@ -1,4 +1,3 @@
-// backend/src/services/distanceTimeEngine.js
 const SPEED_MOVING_THRESHOLD_KMH = 2;
 const GAP_THRESHOLD_SECONDS = 300; // 5 minutes
 const MAX_PLAUSIBLE_SPEED_KMH = 140;

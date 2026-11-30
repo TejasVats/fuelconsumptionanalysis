@@ -1,4 +1,3 @@
-// backend/src/services/moveaiClient.js
 export async function fetchRawTelemetry() {
     const apiUrl = process.env.MOVEAI_API_URL || 'https://portal.moveai.in/gps-test/test';
     const apiKey = process.env.MOVEAI_API_KEY?.trim();
