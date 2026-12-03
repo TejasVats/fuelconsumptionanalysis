@@ -11,8 +11,17 @@ export async function buildVehicleAnalytics() {
 
     const distanceAndTime = analyzeDistanceAndTime(cleaned);
 
-    const fuel = analyzeFluidConsumption(cleaned, 'fuel', 5);      // +5L jump = refuel
-    const adBlue = analyzeFluidConsumption(cleaned, 'adBlue', 2);  // +2L jump = top-up
+    const fuel = analyzeFluidConsumption(cleaned, 'fuel', {
+        refillThreshold: 5,
+        useSmoothedForConsumption: false, // set to false if calculating directly on every raw point
+        windowSize: 5,
+    });
+
+    const adBlue = analyzeFluidConsumption(cleaned, 'adBlue', {
+        refillThreshold: 2,
+        useSmoothedForConsumption: false, // set to false if calculating directly on every raw point
+        windowSize: 5,
+    });
 
     let fuelEfficiencyKmPerLitre = null;
     if (distanceAndTime.totalDistanceKm > 0 && fuel.estimatedConsumed > 0) {
